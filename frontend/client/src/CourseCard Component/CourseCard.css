@@ -1,0 +1,24 @@
+.course-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+  width: 250px;
+  background-color: #f9f9f9;
+}
+
+.course-card h3 {
+  margin-bottom: 10px;
+}
+
+.course-card button {
+  background-color: #1abc9c;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.course-card button:hover {
+  background-color: #16a085;
+}
